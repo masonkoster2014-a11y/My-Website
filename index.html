@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meine Game Website</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#f0f0f0;
+    margin:0;
+    padding:20px;
+}
+
+h1{
+    color:blue;
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.back-button{
+    display:block;
+    width:250px;
+    margin:0 auto 20px auto;
+    text-align:center;
+    background:#28a745;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.back-button:hover{
+    background:#1e7e34;
+}
+
+.container{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.card{
+    background:white;
+    border-radius:15px;
+    padding:20px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+
+.title{
+    font-size:30px;
+    font-weight:bold;
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.poxel{
+    color:orange;
+}
+
+.veck{
+    color:green;
+}
+
+.planet{
+    color:red;
+}
+
+.geo{
+    color:purple;
+}
+
+.play-button{
+    display:block;
+    text-align:center;
+    background:#007bff;
+    color:white;
+    text-decoration:none;
+    padding:15px;
+    border-radius:10px;
+    font-size:20px;
+    margin-bottom:15px;
+}
+
+.play-button:hover{
+    background:#0056b3;
+}
+
+.video-text{
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:10px;
+}
+
+iframe{
+    width:100%;
+    height:250px;
+    border:none;
+    border-radius:10px;
+}
+</style>
+</head>
+
+<body>
+
+<a class="back-button" href="javascript:history.back()">
+⬅ Zurück zum Hauptmenü
+</a>
+
+<h1>
+Hallo, willkommen auf meiner Website!<br>
+Hier ein paar Games für dich.
+</h1>
+
+<div class="container">
+
+    <!-- Poxel.io -->
+    <div class="card">
+        <div class="title poxel">Poxel.io</div>
+
+        <a class="play-button"
+           href="https://www.crazygames.com/game/poxel-io">
+           Spiel starten
+        </a>
+
+        <div class="video-text">
+            Hier ein kleines Video dazu:
+        </div>
+
+        <iframe
+        src="https://www.youtube.com/embed/RE8HiI9QwfE"
+        allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Planet Clicker 2 -->
+    <div class="card">
+        <div class="title planet">Planet Clicker 2</div>
+
+        <a class="play-button"
+           href="https://www.crazygames.com/game/planet-clicker-2">
+           Spiel starten
+        </a>
+
+        <div class="video-text">
+            Hier ein kleines Video dazu:
+        </div>
+
+        <iframe
+        src="https://www.youtube.com/embed/IkSpoLs2_G0"
+        allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Veck.io -->
+    <div class="card">
+        <div class="title veck">Veck.io</div>
+
+        <a class="play-button"
+           href="https://www.crazygames.com/game/veck-io">
+           Spiel starten
+        </a>
+
+        <div class="video-text">
+            Hier ein kleines Video dazu:
+        </div>
+
+        <iframe
+        src="https://www.youtube.com/embed/c1R7AG89QsU"
+        allowfullscreen>
+        </iframe>
+    </div>
+
+    <!-- Geo Guesser -->
+    <div class="card">
+        <div class="title geo">Geo Guesser</div>
+
+        <a class="play-button"
+           href="https://www.crazygames.com/game/worldguessrh">
+           Spiel starten
+        </a>
+
+        <div class="video-text">
+            Hier ein kleines Video dazu:
+        </div>
+
+        <iframe
+        src="https://www.youtube.com/embed/jY2ey8HEB6s"
+        allowfullscreen>
+        </iframe>
+    </div>
+
+</div>
+
+</body>
+</html>
